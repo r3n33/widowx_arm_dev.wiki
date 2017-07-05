@@ -32,6 +32,8 @@
 
 `sudo usermod -a -G dialout yourUserAccount`
 
+`sudo reboot`
+
 ## Clone widowx_arm repository and build:
 
 `mkdir -p ~/widowx_arm/src`
@@ -46,7 +48,7 @@
 
 `catkin_make`
 
-## Execute
+## Test execution without additional sensors
 
 `cd ~/widowx_arm`
 
@@ -65,3 +67,11 @@
 * Sensor package
 
 ` sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
+
+## Test execution with SR300 sensor
+
+`cd ~/widowx_arm`
+
+`source devel/setup.bash`
+
+`roslaunch widowx_arm_bringup arm_moveit.launch sim:=false sr300:=true`
