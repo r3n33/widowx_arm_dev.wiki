@@ -26,6 +26,12 @@
 
 `sudo apt install ros-kinetic-moveit ros-kinetic-pcl-ros`
 
+## dialout permission
+
+* Replace yourUserAccount with the system account you are using
+
+`sudo usermod -a -G dialout yourUserAccount`
+
 ## Clone widowx_arm repository and build:
 
 `mkdir -p ~/widowx_arm/src`
@@ -41,6 +47,8 @@
 `catkin_make`
 
 ## Execute
+
+`cd ~/widowx_arm`
 
 `source devel/setup.bash`
 
