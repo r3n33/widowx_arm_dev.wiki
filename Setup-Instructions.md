@@ -1,0 +1,41 @@
+# Ubuntu 16.04
+
+## Install ROS Kinetic
+
+* http://wiki.ros.org/kinetic/Installation/Ubuntu
+
+`sudo sh -c 'echo "deb http://packages.ros.org/ros/ubuntu $(lsb_release -sc) main" > /etc/apt/sources.list.d/ros-latest.list'`
+
+`sudo apt-key adv --keyserver hkp://ha.pool.sks-keyservers.net:80 --recv-key 421C365BD9FF1F717815A3895523BAEEB01FA116`
+
+`sudo apt update`
+
+`sudo apt install ros-kinetic-desktop`
+
+`sudo rosdep init`
+
+`rosdep update`
+
+`echo "source /opt/ros/kinetic/setup.bash" >> ~/.bashrc`
+
+`source ~/.bashrc`
+
+## Clone widowx_arm repository and build:
+
+`mkdir -p ~/widowx_arm/src`
+
+`cd ~/widowx_arm/src`
+
+`git clone https://github.com/r3n33/widowx_arm_dev.git .`
+
+`git clone https://github.com/Interbotix/arbotix_ros.git -b turtlebot2i`
+
+`cd ~/widowx_arm`
+
+`catkin_make`
+
+## Execute
+
+`source devel/setup.bash`
+
+`roslaunch widowx_arm_bringup arm_moveit.launch sim:=false sr300:=false`
