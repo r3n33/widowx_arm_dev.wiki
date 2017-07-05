@@ -24,6 +24,8 @@
 
 `sudo apt install git htop`
 
+`sudo apt install ros-kinetic-moveit ros-kinetic-pcl-ros`
+
 ## Clone widowx_arm repository and build:
 
 `mkdir -p ~/widowx_arm/src`
