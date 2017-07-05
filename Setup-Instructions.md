@@ -38,7 +38,7 @@
 
 `sudo apt install ros-kinetic-moveit ros-kinetic-pcl-ros`
 
-## dialout permission
+## Setting dialout permission for Arbotix
 
 * Replace yourUserAccount with the system account you are using
 
