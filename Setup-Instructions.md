@@ -20,6 +20,10 @@
 
 `source ~/.bashrc`
 
+## Extra software
+
+`sudo apt install git htop`
+
 ## Clone widowx_arm repository and build:
 
 `mkdir -p ~/widowx_arm/src`
