@@ -10,6 +10,8 @@
 
 `sudo apt update`
 
+`sudo apt upgrade`
+
 `sudo apt install ros-kinetic-desktop`
 
 `sudo rosdep init`
