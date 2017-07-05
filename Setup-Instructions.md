@@ -20,7 +20,19 @@
 
 `source ~/.bashrc`
 
-## Extra software
+## RealSense ROS Package Install:
+
+* [Prerequisites](http://wiki.ros.org/librealsense#Installation_Prerequisites)
+
+`wget -O enable_kernel_sources.sh http://bit.ly/en_krnl_src`
+
+`bash ./enable_kernel_sources.sh`
+
+* Sensor package
+
+` sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
+
+## Additional dependencies
 
 `sudo apt install git htop`
 
@@ -55,18 +67,6 @@
 `source devel/setup.bash`
 
 `roslaunch widowx_arm_bringup arm_moveit.launch sim:=false sr300:=false`
-
-## RealSense ROS Package Install:
-
-* [Prerequisites](http://wiki.ros.org/librealsense#Installation_Prerequisites)
-
-`wget -O enable_kernel_sources.sh http://bit.ly/en_krnl_src`
-
-`bash ./enable_kernel_sources.sh`
-
-* Sensor package
-
-` sudo apt install ros-kinetic-librealsense ros-kinetic-realsense-camera`
 
 ## Test execution with SR300 sensor
 
